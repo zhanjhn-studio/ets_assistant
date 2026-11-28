@@ -1,5 +1,6 @@
-# ets_assistant E听说辅助工具 2026年11月14日停止维护
-
+> [!WARNING]
+> 此项目于2026.11.14停止维护！
+# ets_assistant E听说辅助工具 
 [CN] ets_assistant 一个关于 e听说的辅助工具，详见 `ets_assistant/README.md`。
 
 ets_assistant网站[网站](https://zhanjhn.github.io/etsassistant/guide.html)
